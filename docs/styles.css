@@ -430,6 +430,16 @@ body {
   gap: 20px;
 }
 
+.grid-2 .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.grid-2 .card .btn-block {
+  margin-top: auto;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -637,6 +647,15 @@ body {
   text-align: left;
 }
 
+.mock-article a {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+.mock-article a:hover {
+  color: #7dd3fc;
+}
+
 .mock-ad {
   margin: 0 14px 12px;
   padding: 8px 10px;
@@ -712,6 +731,7 @@ body {
   gap: 8px;
   color: var(--muted);
   font-size: 14px;
+  margin-bottom: 18px;
 }
 
 .check-list li::before {
