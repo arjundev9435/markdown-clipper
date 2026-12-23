@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow" aria-hidden="true"></div>
 
   <header class="nav">
@@ -25,7 +26,7 @@
       </a>
       <nav class="nav-links">
         <a href="#features">Features</a>
-        <a href="#demo">Live Demo</a>
+        <a href="#demo">Interactive Demo</a>
         <a href="#install">Install</a>
         <a href="privacy.html">Privacy</a>
       </nav>
@@ -37,18 +38,65 @@
       <div class="container">
         <div class="pill">
           <span class="pulse-dot"></span>
-          Manifest V3 &bull; 100% Local &bull; Zero Account Required
+          100% Local Manifest V3 &bull; Zero Tracking &bull; Free Forever
         </div>
         <h1>
           Clip any webpage into <span class="gradient-text">clean Markdown</span><br />
-          for ChatGPT, Claude &amp; Notion.
+          in a single click.
         </h1>
         <p class="hero-sub">
-          Stop wasting AI tokens on cookie banners, navigation bars, and sidebar ads. CleanClip extracts the real article or selected text into crisp Markdown with word &amp; token counts in 1 click.
+          Stop burning AI context tokens on cookie popups, navigation menus, and sidebar ads. CleanClip turns messy articles and docs into crisp Markdown with instant word and token estimates.
         </p>
         <div class="hero-actions">
           <a href="#demo" class="btn btn-primary btn-lg">Try Interactive Demo</a>
-          <a href="https://github.com/arjundev9435/markdown-clipper" target="_blank" rel="noopener" class="btn btn-secondary btn-lg">View on GitHub</a>
+          <a href="#install" class="btn btn-secondary btn-lg">Install Free Extension</a>
+        </div>
+
+        <div class="stack-strip">
+          <span>Formatted cleanly for</span>
+          <div class="stack-pills">
+            <span>ChatGPT</span>
+            <span>Claude</span>
+            <span>Notion</span>
+            <span>Obsidian</span>
+            <span>Cursor</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-pane">
+            <div class="pane-top">
+              <span class="pane-badge bad">Before &bull; Messy Webpage</span>
+              <span class="pane-dim">~1,420 noisy tokens</span>
+            </div>
+            <div class="pane-body messy-preview">
+              <div class="messy-chip">NAV: Home &bull; Pricing &bull; Sign In</div>
+              <div class="messy-chip">AD: Save 50% on Cloud Hosting!</div>
+              <div class="clean-snippet">Article: Building Fast Web Apps...</div>
+              <div class="messy-chip">POPUP: Accept 47 tracking cookies</div>
+            </div>
+          </div>
+
+          <div class="showcase-arrow" aria-hidden="true">
+            <span>&rarr;</span>
+          </div>
+
+          <div class="showcase-pane pane-good">
+            <div class="pane-top">
+              <span class="pane-badge good">After &bull; CleanClip Markdown</span>
+              <span class="pane-dim">~95 clean tokens</span>
+            </div>
+            <pre class="pane-code"><code># Building Fast Web Apps
+
+Ship **minimal JavaScript** and cache static pages on a global CDN.
+
+- Inline critical CSS
+- Compress image assets
+
+```js
+console.log("Ready for AI &amp; Notion!");
+```</code></pre>
+          </div>
         </div>
       </div>
     </section>
@@ -56,26 +104,31 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Built for AI &amp; Knowledge Workflows</span>
-          <h2>Clean text in. Better answers out.</h2>
-          <p class="section-sub">Preserves headings, code blocks, lists, and tables while dropping page clutter.</p>
+          <span class="eyebrow">Engineered for Speed &amp; Privacy</span>
+          <h2>Everything your AI &amp; notes workflow needs</h2>
+          <p class="section-sub">Clean structure in, better prompts and organized notes out—without sending a single byte to any server.</p>
         </div>
 
-        <div class="grid-3">
-          <div class="card">
+        <div class="bento-grid">
+          <div class="card bento-wide">
             <div class="icon-box">01</div>
-            <h3>Smart Clutter Removal</h3>
-            <p>Automatically strips navigation menus, sidebars, cookie popups, footers, and ad containers locally in your browser.</p>
+            <h3>Automatic Clutter Stripping</h3>
+            <p>Removes navigation headers, sidebars, cookie banners, comment sections, and ad containers automatically—leaving only the real article or documentation content.</p>
           </div>
           <div class="card">
             <div class="icon-box">02</div>
-            <h3>Token &amp; Word Estimate</h3>
-            <p>See approximate LLM token count and word count before pasting into ChatGPT, Claude, Cursor, or Obsidian.</p>
+            <h3>Word &amp; ~Token Counter</h3>
+            <p>Check approximate LLM token counts instantly before pasting into ChatGPT, Claude, or Cursor.</p>
           </div>
           <div class="card">
             <div class="icon-box">03</div>
-            <h3>Selection or Full Article</h3>
-            <p>Highlight just one section to clip only that part, or click without selecting to capture the entire article.</p>
+            <h3>Selection or Full Page</h3>
+            <p>Highlight a single paragraph or table to clip only your selection, or click with nothing selected to capture the whole article.</p>
+          </div>
+          <div class="card bento-wide">
+            <div class="icon-box">04</div>
+            <h3>Preserves Code Fences, Tables &amp; Links</h3>
+            <p>Keeps language-tagged code blocks (<code>```js</code>), Markdown tables, nested lists, and blockquotes intact—with 1-click toggles for Title/URL header, links, and images.</p>
           </div>
         </div>
       </div>
@@ -85,46 +138,44 @@
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Interactive Playground</span>
-          <h2>See how CleanClip strips page clutter</h2>
-          <p class="section-sub">Click <strong>Simulate CleanClip Extract</strong> below to convert the cluttered mock webpage into clean Markdown.</p>
+          <h2>Test CleanClip live in your browser</h2>
+          <p class="section-sub">Pick a messy page scenario below and click <strong>Extract Clean Markdown</strong>.</p>
         </div>
 
         <div class="playground">
           <div class="playground-bar">
-            <span class="playground-label">Mock Cluttered Webpage (Nav + Ads + Article + Cookie Banner)</span>
-            <button id="runDemoBtn" class="btn btn-primary" type="button">Simulate CleanClip Extract</button>
-          </div>
-
-          <div class="mock-browser" id="mockWebpage">
-            <div class="mock-nav">NAV: Home | Pricing | Login | Sign Up Free</div>
-            <div class="mock-layout">
-              <article class="mock-article">
-                <h3>How to Speed Up Web Apps in 2026</h3>
-                <p>Modern web apps feel instant when you ship <strong>minimal JavaScript</strong> and keep assets lightweight.</p>
-                <ul>
-                  <li>Compress images and inline critical styles</li>
-                  <li>Cache static pages on a global CDN</li>
-                </ul>
-                <pre><code class="language-js">console.log("Clean Markdown preserves code blocks!");</code></pre>
-              </article>
-              <aside class="mock-sidebar">
-                <div class="ad-box">SPONSORED AD: Buy Widget X Now!</div>
-                <div class="ad-box">Subscribe to our daily newsletter!</div>
-              </aside>
+            <div class="tab-group" role="tablist">
+              <button class="tab-btn active" data-preset="blog" type="button">Blog + Ads</button>
+              <button class="tab-btn" data-preset="docs" type="button">API Docs + Table</button>
+              <button class="tab-btn" data-preset="research" type="button">Research Notes</button>
             </div>
-            <div class="mock-cookie">Cookie Notice: We use 42 tracking cookies. [Accept All]</div>
+            <div class="demo-controls">
+              <label class="toggle-chip">
+                <input type="checkbox" id="demoHeaderToggle" checked />
+                <span>Title &amp; URL</span>
+              </label>
+              <label class="toggle-chip">
+                <input type="checkbox" id="demoLinksToggle" checked />
+                <span>Keep Links</span>
+              </label>
+              <button id="runDemoBtn" class="btn btn-primary" type="button">Extract Clean Markdown</button>
+            </div>
           </div>
 
-          <div id="demoOutputBox" class="demo-output hidden">
-            <div class="output-header">
-              <span id="demoOutputMeta" class="output-meta">Clean Markdown</span>
-              <div class="output-actions">
-                <button id="demoCopyMd" class="btn btn-primary btn-sm" type="button">Copy Markdown</button>
-                <button id="demoDownloadMd" class="btn btn-secondary btn-sm" type="button">Download .md</button>
+          <div class="playground-split">
+            <div class="mock-browser" id="mockWebpage"></div>
+
+            <div class="demo-output">
+              <div class="output-header">
+                <span id="demoOutputMeta" class="output-meta">Click Extract Clean Markdown</span>
+                <div class="output-actions">
+                  <button id="demoCopyMd" class="btn btn-primary btn-sm" type="button">Copy MD</button>
+                  <button id="demoDownloadMd" class="btn btn-secondary btn-sm" type="button">.md</button>
+                </div>
               </div>
+              <pre id="demoPreviewCode" class="output-code"></pre>
+              <p id="demoToast" class="demo-toast hidden"></p>
             </div>
-            <pre id="demoPreviewCode" class="output-code"></pre>
-            <p id="demoToast" class="demo-toast hidden"></p>
           </div>
         </div>
       </div>
@@ -133,32 +184,34 @@
     <section id="install" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">100% Free &amp; Private</span>
-          <h2>Install in 2 minutes. Zero tracking.</h2>
+          <span class="eyebrow">Free &amp; Open</span>
+          <h2>Install locally in under 2 minutes</h2>
         </div>
 
         <div class="grid-2">
           <div class="card card-highlight">
-            <h3>Load in Edge, Chrome, or Brave</h3>
-            <p class="card-sub">Works locally on any Chromium browser with zero network permissions.</p>
+            <span class="card-tag">CleanClip v1.0</span>
+            <h3>Edge, Chrome &amp; Brave</h3>
+            <p class="card-sub">100% local Manifest V3 extension with zero external network permissions.</p>
             <ul class="check-list">
-              <li>Clone or download from GitHub</li>
+              <li>Download or clone from GitHub</li>
               <li>Open <code>edge://extensions</code> or <code>chrome://extensions</code></li>
               <li>Enable Developer mode &rarr; Load unpacked</li>
               <li>Select the <code>extension/</code> folder</li>
             </ul>
-            <a href="https://github.com/arjundev9435/markdown-clipper" target="_blank" rel="noopener" class="btn btn-primary btn-block">View Source on GitHub</a>
+            <a href="https://github.com/arjundev9435/markdown-clipper" target="_blank" rel="noopener" class="btn btn-primary btn-block">Get CleanClip on GitHub</a>
           </div>
 
           <div class="card">
-            <h3>Also Check Out GridClip</h3>
-            <p class="card-sub">Need to export website tables or CSS grids to CSV and Excel? Try our sister extension live on the Microsoft Edge Store.</p>
+            <span class="card-tag muted-tag">Sister Extension</span>
+            <h3>Need to export Web Tables? Try GridClip</h3>
+            <p class="card-sub">Export any HTML table or modern CSS Grid list to CSV, Google Sheets, JSON, or Markdown in 1 click.</p>
             <ul class="check-list">
-              <li>Detects HTML tables &amp; modern div grids</li>
-              <li>1-click CSV, Google Sheets, Markdown &amp; JSON</li>
-              <li>100% free and processed locally</li>
+              <li>Live on the Microsoft Edge Add-ons Store</li>
+              <li>Detects HTML tables &amp; modern <code>&lt;div&gt;</code> grids</li>
+              <li>Multi-page collector &amp; batch export included free</li>
             </ul>
-            <a href="https://microsoftedge.microsoft.com/addons/detail/eijdgmaiapjjbpjdailgbmchjjkmgimk" target="_blank" rel="noopener" class="btn btn-secondary btn-block">Get GridClip on Edge Store</a>
+            <a href="https://microsoftedge.microsoft.com/addons/detail/eijdgmaiapjjbpjdailgbmchjjkmgimk" target="_blank" rel="noopener" class="btn btn-secondary btn-block">Install GridClip on Edge Store</a>
           </div>
         </div>
       </div>
@@ -167,9 +220,9 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div><strong>CleanClip</strong> &mdash; Webpage to clean Markdown.</div>
+      <div><strong>CleanClip</strong> &mdash; 100% local webpage-to-Markdown clipper.</div>
       <div class="footer-links">
-        <a href="#demo">Demo</a>
+        <a href="#demo">Playground</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="https://arjundev9435.github.io/table-csv-exporter/" target="_blank" rel="noopener">GridClip</a>
         <a href="mailto:arjundev9435@gmail.com">Support</a>
