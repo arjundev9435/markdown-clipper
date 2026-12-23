@@ -31,7 +31,7 @@ Your ready-to-upload zip & store images:
 
 ## 3. Store Listings (English US)
 - **Short Description:**
-  `Strip ads, menus, and clutter from any webpage or article and copy clean Markdown for ChatGPT, Claude, Notion, or Obsidian in 1 click.`
+  `Strip ads and clutter from any webpage and copy clean Markdown for ChatGPT, Claude, Notion, or Obsidian in 1 click.`
 - **Description:**
 ```text
 CleanClip turns any webpage, blog post, or documentation page into clean, distraction-free Markdown in 1 click—ready to paste into ChatGPT, Claude, Notion, or Obsidian.

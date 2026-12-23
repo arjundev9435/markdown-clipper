@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "CleanClip — Webpage to Clean Markdown",
   "version": "1.0.0",
-  "description": "Strip ads, menus, and clutter from any webpage or article and copy clean Markdown for ChatGPT, Claude, Notion, or Obsidian in 1 click.",
+  "description": "Strip ads and clutter from any webpage and copy clean Markdown for ChatGPT, Claude, Notion, or Obsidian in 1 click.",
   "permissions": [
     "activeTab",
     "scripting",
